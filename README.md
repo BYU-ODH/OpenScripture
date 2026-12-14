@@ -2,6 +2,9 @@
 
 OpenScripture is a open-source dataset for editions of the Book of Mormon and Doctrine and Covenants. OpenScripture.org provides a way to study changes in the Book of Mormon over time by providing easy-to-understand timelines for each word and phrase.
 
+# Citation
+If you have used the OpenScripture dataset, please cite WordCruncher and the BYU Office of Digital Humanities.
+
 # Goals
 
 The OpenScripture project aims to create digital editions of print editions of the Book of Mormon that are currently not freely accessible on the web. The initial scope of this project is to digitize the 1837, 1840, 1841, 1879, and 1920 editions of the Book of Mormon.
